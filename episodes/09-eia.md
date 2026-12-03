@@ -161,7 +161,7 @@ This exercise should take about 10 minutes.
 
 Wherever possible, when considering whether or how to change your approach to universal design,
 make an effort to *involve people with disabilities in decision-making*.
-Carpentries communications channels can be a good place to ask for advice more broadly.
+Carpentries [communications channels][get-involved-page] can be a good place to ask for advice more broadly.
 
 :::::::::::::::::::::::::::::::::::::::::  callout
 
@@ -350,7 +350,7 @@ at the top), though our [\#accessibility channel][slack-accessibility] on [The C
 [slack-join]: https://slack-invite.carpentries.org
 [carpentries-accessibility-statement]: https://carpentries.org/about-us/#accessibility-statement
 [carpentries-accessibility-form]: https://carpentries.typeform.com/to/B2OSYaD0
-
+[get-involved-page]: https://carpentries.org/community/get-involved/
 
 :::::::::::::::::::::::::::::::::::::::: keypoints
 

@@ -226,7 +226,7 @@ The Carpentries Handbook is the definitive source for policies and information, 
 Carpentries-related activities. Useful content includes [template emails and checklists][docs-teach-host] for hosts, Instructors, and helpers and step-by-step [workshop guides](https://docs.carpentries.org/handbooks/instructors.html#step-by-step-guides).
 
 As The Carpentries grows and changes in response to a complex global legal landscape, our policies and procedures are likely to change. Be sure to check
-back for policy changes, and keep in touch on our [communications channels][connect-page] to stay abreast of the latest updates!
+back for policy changes, and keep in touch on our [communications channels][get-involved-page] to stay abreast of the latest updates!
 
 :::::::::::::::::::::::::::::::::::::::::  callout
 
@@ -363,7 +363,7 @@ You will also have a chance to sign-up in the Welcome session.
 [docs]: https://docs.carpentries.org/
 [docs-teach-host]: https://docs.carpentries.org/resources/workshops/
 [docs-noshow]: https://docs.carpentries.org/handbooks/instructors.html#instructor-training-attendance-policy
-[connect-page]: https://carpentries.org/connect/
+[get-involved-page]: https://carpentries.org/community/get-involved/
 [instructors-list]: https://carpentries.topicbox.com/groups/instructors
 [carpentries-incubator]: https://github.com/carpentries-incubator/proposals/
 [template-md]: https://github.com/carpentries/workbench-template-md/
