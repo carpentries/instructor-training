@@ -142,6 +142,11 @@ The key to UDL is creating redundancies such that learners have multiple options
 2. engage, and
 3. share information.
 
+You may hear about fixed “learning types,” such as visual, auditory, or kinesthetic learners.
+Research has not found reliable support for matching instruction to these categories as a way to improve learning ([Pashler et al.][learning-styles-evidence]).
+It is still useful to consider different modes of learning: learners differ in prior knowledge, context, accessibility needs, and preferences.
+UDL responds to those differences by providing multiple options for engagement, representation, and expression rather than sorting learners into types.
+
 :::::::::::::::::::::::::::::::::::::::  challenge
 
 ## Activity: Applying Universal Design in Your Teaching
@@ -342,6 +347,7 @@ at the top), though our [\#accessibility channel][slack-accessibility] on [The C
 [handbook-host-template]: https://docs.carpentries.org/resources/workshops/email_templates.html
 [sketchplanations-curb-cuts]: https://sketchplanations.com/the-curb-cut-effect
 [CAST]: https://udlguidelines.cast.org
+[learning-styles-evidence]: https://doi.org/10.1111/j.1539-6053.2009.01038.x
 [handbook-accessibility-checklist]: https://docs.carpentries.org/resources/workshops/workshop_needs.html#accessibility
 [post-surveys]: https://zenodo.org/record/1325464#.YVJIWS-B0ea
 [34gig]: https://ijoc.org/index.php/ijoc/article/view/1566
