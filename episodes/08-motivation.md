@@ -307,7 +307,7 @@ This exercise should take about 5 minutes.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-[recurse-social-rules]: https://www.recurse.com/manual#sec-environment
+[recurse-social-rules]: https://www.recurse.com/manual#sub-sec-social-rules
 
 
 :::::::::::::::::::::::::::::::::::::::: keypoints
